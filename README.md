@@ -1,16 +1,32 @@
-## Hi there 👋
+## Hi, I'm Havilah 👋  
 
-<!--
-**Havilah-27/Havilah-27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **ECE Student** | 💻 **RTL Design & Verilog** | 🔬 **VLSI Aspirant**  
 
-Here are some ideas to get you started:
+I am an Electronics and Communication Engineering student passionate about  
+**digital design, RTL development, and VLSI fundamentals**.  
+I enjoy building hardware modules from scratch and understanding how real
+industry-level designs work at the RTL level.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 **Connect with me**
+- 💼 LinkedIn: https://www.linkedin.com/in/v-havilah  
+- 📧 Email: havilah.272006@gmail.com
+
+### 🔧 Skills & Tools
+- Verilog HDL (RTL Design)
+- Digital Electronics
+- Combinational & Sequential Circuits
+- Simulation & Debugging
+- Git & GitHub
+
+### 🚀 Projects
+- **ALU Design using Verilog**  
+  → Supports arithmetic and logical operations  
+  → Includes zero and carry flag generation  
+  → Designed with clean RTL coding practices
+
+### 🌱 Currently Learning
+- Advanced Verilog concepts  
+- FSM-based designs  
+- Industry-oriented RTL design flow
+
+📫 **Let’s connect and build meaningful hardware designs together!**
